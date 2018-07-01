@@ -9,3 +9,8 @@
 * [Delaware](https://github.com/cbgoodman/localdebtlimits/wiki/Delaware)
 * [Florida](https://github.com/cbgoodman/localdebtlimits/wiki/Florida)
 * [Georgia](https://github.com/cbgoodman/localdebtlimits/wiki/Georgia)
+* [Hawaii](https://github.com/cbgoodman/localdebtlimits/wiki/Hawaii)
+* [Idaho](https://github.com/cbgoodman/localdebtlimits/wiki/Idaho)
+* [Illinois](https://github.com/cbgoodman/localdebtlimits/wiki/Illinois)
+* [Indiana](https://github.com/cbgoodman/localdebtlimits/wiki/Indiana)
+* [Iowa](https://github.com/cbgoodman/localdebtlimits/wiki/Iowa)
