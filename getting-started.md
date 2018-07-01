@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Accessing the data
 There are two ways to access the datasets. You can download the raw data and code and compile the finished datasets on your own using Stata. Or you can download the precompiled datasets for immediate use.
 
